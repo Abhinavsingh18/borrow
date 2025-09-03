@@ -17,7 +17,7 @@ const Home = () => {
             link="/dailyborrower"
             icon="📅"
           />
-          <Card
+          {/* <Card
             title="Monthly Scheme"
             description="Manage monthly installments for borrowers"
             link="/monthlyborrower"
@@ -28,13 +28,13 @@ const Home = () => {
             description="Manage financed installments for borrowers"
             link="/financeborrower"
             icon="📆"
-          />
+          /> */}
           <Card
             title="Borrower"
             description="Add a new borrower to the system"
             link="/registerdailyborrower"
-            link2="/registermonthlyborrower"
-            link3="/registerfinanceborrower"
+            // link2="/registermonthlyborrower"
+            // link3="/registerfinanceborrower"
             icon="👤"
           />
         </div>
